@@ -13,14 +13,12 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-
 package br.com.fluentvalidator.context;
 
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.Optional;
-
 import br.com.fluentvalidator.exception.ValidationException;
 
 /**
@@ -29,81 +27,71 @@ import br.com.fluentvalidator.exception.ValidationException;
  */
 public final class ValidationResult {
 
-  private final boolean valid;
+    private final boolean valid;
 
-  private final Collection<Error> errors;
+    private final Collection<Error> errors;
 
-  /**
-   * Creates a successful validation result with no errors.
-   *
-   * @return a ValidationResult indicating success
-   */
-  public static ValidationResult ok() {
-    return new ValidationResult(true, new ArrayList<>());
-  }
-
-  /**
-   * Creates a failed validation result with the specified errors.
-   *
-   * @param messages the collection of validation errors
-   * @return a ValidationResult indicating failure with the given errors
-   */
-  public static ValidationResult fail(final Collection<Error> messages) {
-    return new ValidationResult(false, Optional.ofNullable(messages).orElse(new ArrayList<>()));
-  }
-
-  /**
-   * Private constructor to create a ValidationResult instance.
-   *
-   * @param valid whether the validation passed
-   * @param messages the collection of validation errors
-   */
-  private ValidationResult(final boolean valid, final Collection<Error> messages) {
-    this.valid = valid;
-    errors = Collections.unmodifiableCollection(messages);
-  }
-
-  /**
-   * Throws a ValidationException if the validation result is invalid.
-   *
-   * @param <T> the type of ValidationException to throw
-   * @param clazz the class of the exception to throw
-   * @throws T if the validation result is invalid
-   */
-  public <T extends ValidationException> void isInvalidThrow(final Class<T> clazz) {
-    if (!isValid()) {
-      throw ValidationException.create(clazz, this);
+    /**
+     * Creates a successful validation result with no errors.
+     *
+     * @return a ValidationResult indicating success
+     */
+    public static ValidationResult ok() {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-  }
 
-  /**
-   * Returns whether the validation passed.
-   *
-   * @return true if the validation passed, false otherwise
-   */
-  public boolean isValid() {
-    return valid;
-  }
+    /**
+     * Creates a failed validation result with the specified errors.
+     *
+     * @param messages the collection of validation errors
+     * @return a ValidationResult indicating failure with the given errors
+     */
+    public static ValidationResult fail(final Collection<Error> messages) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /**
-   * Returns the collection of validation errors.
-   *
-   * @return an unmodifiable collection of validation errors
-   */
-  public Collection<Error> getErrors() {
-    return errors;
-  }
+    /**
+     * Private constructor to create a ValidationResult instance.
+     *
+     * @param valid whether the validation passed
+     * @param messages the collection of validation errors
+     */
+    private ValidationResult(final boolean valid, final Collection<Error> messages) {
+        this.valid = valid;
+        errors = Collections.unmodifiableCollection(messages);
+    }
 
-  @Override
-  public String toString() {
-    final StringBuilder builder = new StringBuilder();
-    builder.append("ValidationResult [valid=");
-    builder.append(valid);
-    builder.append(", ");
-    builder.append("errors=");
-    builder.append(errors);
-    builder.append("]");
-    return builder.toString();
-  }
+    /**
+     * Throws a ValidationException if the validation result is invalid.
+     *
+     * @param <T> the type of ValidationException to throw
+     * @param clazz the class of the exception to throw
+     * @throws T if the validation result is invalid
+     */
+    public <T extends ValidationException> void isInvalidThrow(final Class<T> clazz) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
+    /**
+     * Returns whether the validation passed.
+     *
+     * @return true if the validation passed, false otherwise
+     */
+    public boolean isValid() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    /**
+     * Returns the collection of validation errors.
+     *
+     * @return an unmodifiable collection of validation errors
+     */
+    public Collection<Error> getErrors() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    @Override
+    public String toString() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

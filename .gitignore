@@ -94,3 +94,7 @@ logs/
 pom.xml.releaseBackup
 .attach_*
 release.properties
+
+.aider*
+.commit0_scripts/
+.github/workflows/

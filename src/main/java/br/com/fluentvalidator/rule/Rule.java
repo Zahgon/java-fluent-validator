@@ -13,7 +13,6 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-
 package br.com.fluentvalidator.rule;
 
 /**
@@ -24,35 +23,34 @@ package br.com.fluentvalidator.rule;
  */
 public interface Rule<T> {
 
-  /**
-   * Applies the validation rule to the given instance.
-   *
-   * @param instance the instance to validate
-   * @return true if the instance passes the validation, false otherwise
-   */
-  default boolean apply(final T instance) {
-    return true;
-  }
+    /**
+     * Applies the validation rule to the given instance.
+     *
+     * @param instance the instance to validate
+     * @return true if the instance passes the validation, false otherwise
+     */
+    default boolean apply(final T instance) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /**
-   * Applies the validation rule to a value associated with an object.
-   *
-   * @param instance the parent object (used for context)
-   * @param value the value to validate
-   * @return true if the value passes the validation, false otherwise
-   */
-  default boolean apply(final Object instance, final T value) {
-    return apply(value);
-  }
+    /**
+     * Applies the validation rule to a value associated with an object.
+     *
+     * @param instance the parent object (used for context)
+     * @param value the value to validate
+     * @return true if the value passes the validation, false otherwise
+     */
+    default boolean apply(final Object instance, final T value) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /**
-   * Determines if this rule supports the given instance.
-   *
-   * @param instance the instance to check
-   * @return true if this rule supports the instance, false otherwise
-   */
-  default boolean support(final T instance) {
-    return true;
-  }
-
+    /**
+     * Determines if this rule supports the given instance.
+     *
+     * @param instance the instance to check
+     * @return true if this rule supports the instance, false otherwise
+     */
+    default boolean support(final T instance) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

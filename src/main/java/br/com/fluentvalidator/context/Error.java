@@ -13,7 +13,6 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-
 package br.com.fluentvalidator.context;
 
 /**
@@ -21,97 +20,80 @@ package br.com.fluentvalidator.context;
  */
 public class Error {
 
-  private final String message;
+    private final String message;
 
-  private final String field;
+    private final String field;
 
-  private final Object attemptedValue;
+    private final Object attemptedValue;
 
-  private final String code;
+    private final String code;
 
-  /**
-   * Creates a new validation error.
-   *
-   * @param field the name of the field that failed validation
-   * @param message the error message describing the validation failure
-   * @param code the error code for the validation failure
-   * @param attemptedValue the value that failed validation
-   * @return a new Error instance
-   */
-  public static Error create(final String field, final String message, final String code, final Object attemptedValue) {
-    return new Error(field, message, code, attemptedValue);
-  }
+    /**
+     * Creates a new validation error.
+     *
+     * @param field the name of the field that failed validation
+     * @param message the error message describing the validation failure
+     * @param code the error code for the validation failure
+     * @param attemptedValue the value that failed validation
+     * @return a new Error instance
+     */
+    public static Error create(final String field, final String message, final String code, final Object attemptedValue) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /**
-   * Protected constructor to create an Error instance.
-   *
-   * @param field the name of the field that failed validation
-   * @param message the error message
-   * @param code the error code
-   * @param attemptedValue the value that failed validation
-   */
-  protected Error(final String field, final String message, final String code, final Object attemptedValue) {
-    this.field = field;
-    this.message = message;
-    this.code = code;
-    this.attemptedValue = attemptedValue;
-  }
+    /**
+     * Protected constructor to create an Error instance.
+     *
+     * @param field the name of the field that failed validation
+     * @param message the error message
+     * @param code the error code
+     * @param attemptedValue the value that failed validation
+     */
+    protected Error(final String field, final String message, final String code, final Object attemptedValue) {
+        this.field = field;
+        this.message = message;
+        this.code = code;
+        this.attemptedValue = attemptedValue;
+    }
 
-  /**
-   * Returns the name of the field that failed validation.
-   *
-   * @return the field name
-   */
-  public String getField() {
-    return field;
-  }
+    /**
+     * Returns the name of the field that failed validation.
+     *
+     * @return the field name
+     */
+    public String getField() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /**
-   * Returns the error message describing the validation failure.
-   *
-   * @return the error message
-   */
-  public String getMessage() {
-    return message;
-  }
+    /**
+     * Returns the error message describing the validation failure.
+     *
+     * @return the error message
+     */
+    public String getMessage() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /**
-   * Returns the error code for the validation failure.
-   *
-   * @return the error code
-   */
-  public String getCode() {
-    return code;
-  }
+    /**
+     * Returns the error code for the validation failure.
+     *
+     * @return the error code
+     */
+    public String getCode() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /**
-   * Returns the value that failed validation.
-   *
-   * @return the attempted value
-   */
-  public Object getAttemptedValue() {
-    return attemptedValue;
-  }
+    /**
+     * Returns the value that failed validation.
+     *
+     * @return the attempted value
+     */
+    public Object getAttemptedValue() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public String toString() {
-    final StringBuilder builder = new StringBuilder();
-
-    builder.append("Error [");
-    builder.append("message=");
-    builder.append(message);
-    builder.append(", ");
-    builder.append("field=");
-    builder.append(field);
-    builder.append(", ");
-    builder.append("attemptedValue=");
-    builder.append(attemptedValue);
-    builder.append(", ");
-    builder.append("code=");
-    builder.append(code);
-    builder.append("]");
-
-    return builder.toString();
-  }
-
+    @Override
+    public String toString() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

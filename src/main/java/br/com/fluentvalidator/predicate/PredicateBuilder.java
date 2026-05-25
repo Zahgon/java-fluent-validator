@@ -13,7 +13,6 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-
 package br.com.fluentvalidator.predicate;
 
 import java.util.function.Predicate;
@@ -36,46 +35,45 @@ import java.util.function.Predicate;
  */
 public final class PredicateBuilder<T> implements Predicate<T> {
 
-  /**
-   * The wrapped predicate that performs the actual test logic.
-   */
-  private final Predicate<T> predicate;
+    /**
+     * The wrapped predicate that performs the actual test logic.
+     */
+    private final Predicate<T> predicate;
 
-  /**
-   * Creates a new PredicateBuilder instance wrapping the given predicate.
-   * This is the preferred way to create instances of this class.
-   *
-   * @param <T> the type of the input to the predicate
-   * @param predicate the predicate to wrap; must not be null
-   * @return a new PredicateBuilder instance wrapping the given predicate
-   * @throws NullPointerException if the predicate is null
-   */
-  public static <T> Predicate<T> from(final Predicate<T> predicate) {
-    return new PredicateBuilder<>(predicate);
-  }
+    /**
+     * Creates a new PredicateBuilder instance wrapping the given predicate.
+     * This is the preferred way to create instances of this class.
+     *
+     * @param <T> the type of the input to the predicate
+     * @param predicate the predicate to wrap; must not be null
+     * @return a new PredicateBuilder instance wrapping the given predicate
+     * @throws NullPointerException if the predicate is null
+     */
+    public static <T> Predicate<T> from(final Predicate<T> predicate) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /**
-   * Private constructor to create a new PredicateBuilder instance.
-   * Use the {@link #from(Predicate)} factory method instead.
-   *
-   * @param predicate the predicate to wrap; must not be null
-   * @throws NullPointerException if the predicate is null
-   */
-  private PredicateBuilder(final Predicate<T> predicate) {
-    this.predicate = predicate;
-  }
+    /**
+     * Private constructor to create a new PredicateBuilder instance.
+     * Use the {@link #from(Predicate)} factory method instead.
+     *
+     * @param predicate the predicate to wrap; must not be null
+     * @throws NullPointerException if the predicate is null
+     */
+    private PredicateBuilder(final Predicate<T> predicate) {
+        this.predicate = predicate;
+    }
 
-  /**
-   * Evaluates this predicate on the given argument by delegating to the
-   * wrapped predicate.
-   *
-   * @param value the input argument to test
-   * @return {@code true} if the input argument matches the predicate,
-   *         otherwise {@code false}
-   */
-  @Override
-  public boolean test(final T value) {
-    return predicate.test(value);
-  }
-
+    /**
+     * Evaluates this predicate on the given argument by delegating to the
+     * wrapped predicate.
+     *
+     * @param value the input argument to test
+     * @return {@code true} if the input argument matches the predicate,
+     *         otherwise {@code false}
+     */
+    @Override
+    public boolean test(final T value) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

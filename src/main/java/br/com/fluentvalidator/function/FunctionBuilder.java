@@ -13,7 +13,6 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-
 package br.com.fluentvalidator.function;
 
 import java.util.Objects;
@@ -38,29 +37,28 @@ import java.util.function.Function;
  */
 public final class FunctionBuilder<I, O> implements Function<I, O> {
 
-  private final Function<I, O> function;
+    private final Function<I, O> function;
 
-  private FunctionBuilder(final Function<I, O> function) {
-    this.function = function;
-  }
+    private FunctionBuilder(final Function<I, O> function) {
+        this.function = function;
+    }
 
-  public static <I, O> Function<I, O> of(final Function<I, O> function) {
-    return new FunctionBuilder<>(function);
-  }
+    public static <I, O> Function<I, O> of(final Function<I, O> function) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public O apply(final I value) {
-    return Objects.nonNull(value) ? function.apply(value) : null;
-  }
+    @Override
+    public O apply(final I value) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public <V> Function<I, V> andThen(final Function<? super O, ? extends V> after) {
-    return of(i -> of(after).apply(this.apply(i)));
-  }
+    @Override
+    public <V> Function<I, V> andThen(final Function<? super O, ? extends V> after) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public <V> Function<V, O> compose(final Function<? super V, ? extends I> before) {
-    return of(v -> this.apply(of(before).apply(v)));
-  }
-
+    @Override
+    public <V> Function<V, O> compose(final Function<? super V, ? extends I> before) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

@@ -13,7 +13,6 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-
 package br.com.fluentvalidator.rule;
 
 import java.util.Collection;
@@ -24,33 +23,32 @@ import java.util.Collection;
  */
 class RuleProcessorFailFast implements RuleProcessorStrategy {
 
-  /**
-   * Processes rules against a value with an associated object.
-   * Stops processing on the first failure.
-   *
-   * @param obj the parent object (used for context)
-   * @param value the value to validate
-   * @param rules the collection of rules to apply
-   * @param <E> the type of the value
-   * @return true if all rules pass, false if any fails
-   */
-  @Override
-  public <E> boolean process(final Object obj, final E value, final Collection<Rule<E>> rules) {
-    return rules.stream().allMatch(rule -> this.process(obj, value, rule));
-  }
+    /**
+     * Processes rules against a value with an associated object.
+     * Stops processing on the first failure.
+     *
+     * @param obj the parent object (used for context)
+     * @param value the value to validate
+     * @param rules the collection of rules to apply
+     * @param <E> the type of the value
+     * @return true if all rules pass, false if any fails
+     */
+    @Override
+    public <E> boolean process(final Object obj, final E value, final Collection<Rule<E>> rules) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /**
-   * Processes rules against a value.
-   * Stops processing on the first failure.
-   *
-   * @param value the value to validate
-   * @param rules the collection of rules to apply
-   * @param <E> the type of the value
-   * @return true if all rules pass, false if any fails
-   */
-  @Override
-  public <E> boolean process(final E value, final Collection<Rule<E>> rules) {
-    return rules.stream().allMatch(rule -> this.process(value, rule));
-  }
-
+    /**
+     * Processes rules against a value.
+     * Stops processing on the first failure.
+     *
+     * @param value the value to validate
+     * @param rules the collection of rules to apply
+     * @param <E> the type of the value
+     * @return true if all rules pass, false if any fails
+     */
+    @Override
+    public <E> boolean process(final E value, final Collection<Rule<E>> rules) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

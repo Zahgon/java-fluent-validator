@@ -13,12 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-
 package br.com.fluentvalidator.handler;
 
 import java.util.Collection;
 import java.util.Collections;
-
 import br.com.fluentvalidator.context.Error;
 
 /**
@@ -29,25 +27,24 @@ import br.com.fluentvalidator.context.Error;
  */
 public interface HandlerInvalidField<P> {
 
-  /**
-   * Handles an invalid field scenario.
-   *
-   * @param attemptedValue the value that failed validation
-   * @return a collection of validation errors
-   */
-  default Collection<Error> handle(final P attemptedValue) {
-    return Collections.emptyList();
-  }
+    /**
+     * Handles an invalid field scenario.
+     *
+     * @param attemptedValue the value that failed validation
+     * @return a collection of validation errors
+     */
+    default Collection<Error> handle(final P attemptedValue) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /**
-   * Handles an invalid field scenario with the parent object context.
-   *
-   * @param instance the parent object (used for context)
-   * @param attemptedValue the value that failed validation
-   * @return a collection of validation errors
-   */
-  default Collection<Error> handle(final Object instance, final P attemptedValue) {
-    return handle(attemptedValue);
-  }
-
+    /**
+     * Handles an invalid field scenario with the parent object context.
+     *
+     * @param instance the parent object (used for context)
+     * @param attemptedValue the value that failed validation
+     * @return a collection of validation errors
+     */
+    default Collection<Error> handle(final Object instance, final P attemptedValue) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }
